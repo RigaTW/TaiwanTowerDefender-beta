@@ -41,6 +41,10 @@
 
 ### iPhone 和 iPad
 
-正在內部測試，還沒開放加入。開放後這裡會放 TestFlight 連結，點了就能自己加入。
+1. 先到 App Store 安裝 Apple 的 TestFlight。
+2. 用 iPhone 或 iPad 打開[加入連結](https://testflight.apple.com/join/1fHednXN)，按接受和安裝。
+3. 有新版時 TestFlight 會通知你。
+
+名額 50 人，額滿就暫時不能加入。iOS 版目前不能登入，刪掉遊戲進度就會不見。
 
 遊戲還在測試，畫面和難度會繼續調整。更多介紹看[官網](https://easy2live.net/twtd/)，有問題或建議請寫信到 [service@easy2live.net](mailto:service@easy2live.net)。
